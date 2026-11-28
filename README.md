@@ -635,3 +635,34 @@ Every contribution, no matter how small, makes a real difference.
 | Patreon | [🎨 Become a patron](https://patreon.com/TerenceParrie) |
 
 Thank you! 🙏 Every sponsor gets a shout-out in our monthly newsletter.
+
+
+## Search
+
+### Option 1: Postgres Full-Text (built-in, no infra)
+```sql
+CREATE INDEX idx_items_search ON items USING gin(to_tsvector('english', name || ' ' || description));
+
+SELECT * FROM items
+WHERE to_tsvector('english', name || ' ' || description) @@ plainto_tsquery('english', 'red shoes');
+```
+
+### Option 2: Elasticsearch (more features)
+- Fuzzy search, suggest, aggregations
+- Sync via Debezium CDC from Postgres WAL
+
+### Option 3: Meilisearch (simplest)
+```yaml
+repo:
+  search:
+    provider: meilisearch
+    url: http://localhost:7700
+    api-key: ${MEILI_KEY}
+```
+
+### Recommendation
+| Need | Choice |
+|------|--------|
+| < 1M documents | Postgres FTS |
+| 1-100M, features needed | Elasticsearch |
+| Simple + fast setup | Meilisearch |
