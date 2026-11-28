@@ -620,3 +620,18 @@ Made by **Ansub Khan**. I build things like this with AI every week.
 <sub>MIT License</sub>
 
 </div>
+
+
+## Support This Project 💜
+
+If tv-detox helps you or your company, please consider supporting development.
+Every contribution, no matter how small, makes a real difference.
+
+| Platform | Link |
+|----------|------|
+| GitHub Sponsors | [❤️ Sponsor](https://github.com/sponsors/TerenceParrie) |
+| Open Collective | [💚 Donate](https://opencollective.com/tv-detox) |
+| Ko-fi | [☕ Buy us a coffee](https://ko-fi.com/TerenceParrie) |
+| Patreon | [🎨 Become a patron](https://patreon.com/TerenceParrie) |
+
+Thank you! 🙏 Every sponsor gets a shout-out in our monthly newsletter.
